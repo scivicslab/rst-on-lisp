@@ -1,5 +1,5 @@
 ;;; subject: globus-toolkit-4 23.5 Security Considerations (23.5.1-23.5.3 and Auditing are each one copy of design.security-decision.lisp)
-;;; made-from: doc_Base011/docs/Books-Programming/GlobusToolkit/Chap23/globus_toolkit_p401-410 / s235
+;;; made-from: doc_Base050/docs/Books-Programming/GlobusToolkit/Chap23/globus_toolkit_p401-410 / s235
 ;;; members: p-sec-matters p-sec-tradeoff p-sec-plan, and each security decision
 ;;; left-out: p-authz-more (decisions a real system would add)
 ;;; included by: design.lisp (s-security); the security decisions

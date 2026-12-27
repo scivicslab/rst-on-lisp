@@ -1,5 +1,5 @@
 (in-package :rst)
-(defsubjects core-java-14-vol1 :book "/home/devteam/works/doc_Base011/docs/Books-Programming/CoreJava14th_Vol1")
+(defsubjects core-java-14-vol1 :book "/home/devteam/works/doc_Base050/docs/Books-Programming/CoreJava14th_Vol1")
 (subject "1" "An Introduction to Java" :file "Chap01/1. An Introduction to Java _ Core Java, Vol. I_ Fundamentals, 14th Edition_p001-005/1. An Introduction to Java _ Core Java, Vol. I_ Fundamentals, 14th Edition_p001-005.md")
 (subject "1.1" "Java as a Programming Platform" :file "Chap01/1. An Introduction to Java _ Core Java, Vol. I_ Fundamentals, 14th Edition_p001-005/1. An Introduction to Java _ Core Java, Vol. I_ Fundamentals, 14th Edition_p001-005.md")
 (subject "1.2" "The Java \"White Paper\" Buzzwords" :file "Chap01/1. An Introduction to Java _ Core Java, Vol. I_ Fundamentals, 14th Edition_p001-005/1. An Introduction to Java _ Core Java, Vol. I_ Fundamentals, 14th Edition_p001-005.md")

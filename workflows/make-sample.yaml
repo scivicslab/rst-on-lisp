@@ -12,7 +12,7 @@ description: |
 params:
   book:
     label: "The book's markdown file"
-    description: "Absolute path of one file of the book, e.g. under doc_Base011/docs/Books-Programming/"
+    description: "Absolute path of one file of the book, e.g. under doc_Base050/docs/Books-Programming/"
     type: text
     required: true
   heading:

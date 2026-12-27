@@ -1,5 +1,5 @@
 ;;; subject: 4/Sec16 Summary: what the chapter covered, part by part, and what comes next
-;;; made-from: doc_Base011/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p086-090 / summary
+;;; made-from: doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p086-090 / summary
 ;;; members: the one paragraph of summary
 ;;; left-out: none
 (defrule summary -> summary/p)

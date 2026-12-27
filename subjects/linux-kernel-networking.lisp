@@ -1,5 +1,5 @@
 (in-package :rst)
-(defsubjects linux-kernel-networking :book "/home/devteam/works/doc_Base011/docs/Books-Infra/LinuxKernelNetworking" :from "publisher's table of contents; sections are flat under their chapter")
+(defsubjects linux-kernel-networking :book "/home/devteam/works/doc_Base050/docs/Books-Infra/LinuxKernelNetworking" :from "publisher's table of contents; sections are flat under their chapter")
 (subject "1" "Introduction")
 (subject "1/Sec1" "The Linux Network Stack" :file "Chap01/CHAPTER 1_ Introduction _ Linux Kernel Networking_ Implementation and Theory_p001-005/CHAPTER 1_ Introduction _ Linux Kernel Networking_ Implementation and Theory_p001-005.md")
 (subject "1/Sec2" "The Network Device" :file "Chap01/CHAPTER 1_ Introduction _ Linux Kernel Networking_ Implementation and Theory_p006-010/CHAPTER 1_ Introduction _ Linux Kernel Networking_ Implementation and Theory_p006-010.md")

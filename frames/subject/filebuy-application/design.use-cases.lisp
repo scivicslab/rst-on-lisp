@@ -1,5 +1,5 @@
 ;;; subject: globus-toolkit-4 23.3 Use Cases (23.3.1-23.3.3 are each one copy of design.use-case.lisp)
-;;; made-from: doc_Base011/docs/Books-Programming/GlobusToolkit/Chap23/globus_toolkit_p391-400 / s233; 401-410 / s2331 s2332 s2333
+;;; made-from: doc_Base050/docs/Books-Programming/GlobusToolkit/Chap23/globus_toolkit_p391-400 / s233; 401-410 / s2331 s2332 s2333
 ;;; members: p-cases p-cases-plan, and in each scenario its sequence and steps, each design detail, each general concept
 ;;; left-out: none
 ;;; included by: design.lisp (s-cases); the use cases, one by one

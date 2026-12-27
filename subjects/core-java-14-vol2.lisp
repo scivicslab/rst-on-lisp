@@ -1,5 +1,5 @@
 (in-package :rst)
-(defsubjects core-java-14-vol2 :book "/home/devteam/works/doc_Base011/docs/Books-Programming/CoreJava14th_Vol2")
+(defsubjects core-java-14-vol2 :book "/home/devteam/works/doc_Base050/docs/Books-Programming/CoreJava14th_Vol2")
 (subject "1" "Streams" :file "Chap01/1. Streams _ Core Java, Volume II_ Advanced Features, 14th Edition_p001-005/1. Streams _ Core Java, Volume II_ Advanced Features, 14th Edition_p001-005.md")
 (subject "1.1" "From Iterating to Stream Operations" :file "Chap01/1. Streams _ Core Java, Volume II_ Advanced Features, 14th Edition_p001-005/1. Streams _ Core Java, Volume II_ Advanced Features, 14th Edition_p001-005.md")
 (subject "1.2" "Stream Creation" :file "Chap01/1. Streams _ Core Java, Volume II_ Advanced Features, 14th Edition_p006-010/1. Streams _ Core Java, Volume II_ Advanced Features, 14th Edition_p006-010.md")

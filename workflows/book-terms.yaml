@@ -17,7 +17,7 @@ description: |
 params:
   book:
     label: "The book's directory"
-    description: "Absolute path (no ~) of the directory whose subdirectories hold one .md per part, e.g. /home/devteam/works/doc_Base011/docs/Books/CoreJava14th_Vol1/Chap04"
+    description: "Absolute path (no ~) of the directory whose subdirectories hold one .md per part, e.g. /home/devteam/works/doc_Base050/docs/Books/CoreJava14th_Vol1/Chap04"
     type: text
     required: true
   out:
