@@ -1,5 +1,5 @@
 ;;; subject: opendev-terminal-agent-2603 2.3.5 Context-Injected Error Recovery: how a failed tool call is turned into targeted recovery guidance placed right before the next model call, with a bounded number of attempts
-;;; made-from: doc_Base012/docs/Papers-AgentHarness/opendev-terminal-agent/03_context-engineering/03_context-engineering.lisp / p-error-as-context p-error-recovery-steps p-error-nudge-budget
+;;; made-from: PapersAgentHarness_px_ef6086_oo01 / p-error-as-context p-error-recovery-steps p-error-nudge-budget
 ;;; members: steps
 ;;; moved into design-decision items: p-error-as-context (recovery guidance injected for a failed call); p-error-nudge-budget (a bounded number of attempts)
 ;;; children (:include / :frame, in the text's order): decisions (each item one copy of opendev.design-decision.lisp)

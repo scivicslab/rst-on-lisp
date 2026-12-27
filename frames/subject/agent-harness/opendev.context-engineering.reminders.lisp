@@ -1,5 +1,5 @@
 ;;; subject: opendev-terminal-agent-2603 2.3.4 Context-Aware System Reminders: how short messages are injected just before the decision that would otherwise go wrong, so that early instructions keep their effect in a long run
-;;; made-from: doc_Base012/docs/Papers-AgentHarness/opendev-terminal-agent/03_context-engineering/03_context-engineering.lisp / p-reminder-problem p-reminder-example p-reminder-cause p-reminder-approach p-event-detectors p-reminder-templates p-reminder-guards p-user-role-choice p-reminder-degradation p-reminder-evolution
+;;; made-from: PapersAgentHarness_px_ef6086_oo01 / p-reminder-problem p-reminder-example p-reminder-cause p-reminder-approach p-event-detectors p-reminder-templates p-reminder-guards p-user-role-choice p-reminder-degradation p-reminder-evolution
 ;;; members: problem cause detectors
 ;;; moved into design-decision items: p-reminder-approach (short reminders just in time); p-reminder-templates (reminder text kept outside the code); p-reminder-guards (caps and one-shot flags); p-user-role-choice (reminders sent in the user role); p-reminder-degradation (the agent still works without reminders)
 ;;; children (:include / :frame, in the text's order): decisions (each item one copy of opendev.design-decision.lisp), changes (each item one copy of opendev.design-change.lisp)

@@ -1,6 +1,6 @@
 ;;; subject: core-java-14-vol1 3.1 A Simple Java Program
-;;; made-from: doc_Base050/docs/Books-Programming/CoreJava14th_Vol1/Chap03/3. Fundamental Programming Structures in Java _ Core Java, Vol. I_ Fundamentals, 14th Edition_p001-005 / s31
-;;; made-from: doc_Base050/docs/Books-Programming/CoreJava14th_Vol1/Chap03/3. Fundamental Programming Structures in Java _ Core Java, Vol. I_ Fundamentals, 14th Edition_p006-010 / s31
+;;; made-from: BooksProgramming_p1_9f71ab_oo01 / s31
+;;; made-from: BooksProgramming_p6_b5d810_oo01 / s31
 ;;; members: p-whole p-case p-method p-println p-class p-note-class p-old-main p-io p-older-java p-body p-call p-string p-args p-run p-compile p-launch
 ;;; elsewhere: p-braces -> 3.8.1 Block Scope; p-naming -> 4 (class names); p-print -> 3.7 Input and Output
 ;;; left-out: p-style (a matter of taste), p-spec-note p-bug-story (history of the launcher)

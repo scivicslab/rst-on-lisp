@@ -1,5 +1,5 @@
 ;;; subject: opendev-terminal-agent-2603 2.5.1 Session Storage: how one conversation is stored as a metadata file and a transcript, written safely, saved automatically, indexed, titled and resumed
-;;; made-from: doc_Base012/docs/Papers-AgentHarness/opendev-terminal-agent/05_persistence/05_persistence.lisp / p-session-files p-safe-write p-auto-save p-session-index p-session-titles p-cost-metadata p-legacy-migration
+;;; made-from: PapersAgentHarness_px_cc8b47_oo01 / p-session-files p-safe-write p-auto-save p-session-index p-session-titles p-cost-metadata p-legacy-migration
 ;;; members: titles cost
 ;;; moved into design-decision items: p-session-files (metadata and transcript in two files); p-safe-write (lock, temporary file, atomic rename); p-auto-save (saving every few turns); p-session-index (a self-healing index)
 ;;; children (:include / :frame, in the text's order): decisions (each item one copy of opendev.design-decision.lisp), changes (each item one copy of opendev.design-change.lisp)

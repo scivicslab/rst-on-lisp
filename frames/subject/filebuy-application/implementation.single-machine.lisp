@@ -1,5 +1,5 @@
 ;;; subject: globus-toolkit-4 24.1.1 Running FileBuy on a Single Machine
-;;; made-from: doc_Base050/docs/Books-Programming/GlobusToolkit/Chap24/globus_toolkit_p411-420 / s2411
+;;; made-from: BooksProgramming_px_c7cb11_oo01 / s2411
 ;;; members: p-single-can p-single-copy p-single-caution p-single-ports p-single-shells
 ;;; left-out: none
 (defrule single-machine -> p-single-can p-single-copy p-single-ports p-single-ports/code p-single-shells)

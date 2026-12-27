@@ -1,5 +1,5 @@
 ;;; subject: opendev-terminal-agent-2603 2.4.6 User Interaction, Task Management, and Planning: the eight tools that let the agent ask structured questions, track tasks, get a plan approved and signal completion
-;;; made-from: doc_Base012/docs/Papers-AgentHarness/opendev-terminal-agent/04_tool-system/04_tool-system.lisp / p-interaction-tools p-ask-user p-ask-user-rendering p-task-tracking p-present-plan p-plan-to-todos p-task-complete p-interaction-evolution
+;;; made-from: PapersAgentHarness_px_4b87f6_oo01 / p-interaction-tools p-ask-user p-ask-user-rendering p-task-tracking p-present-plan p-plan-to-todos p-task-complete p-interaction-evolution
 ;;; members: overview plan-outcomes
 ;;; moved into design-decision items: p-task-complete (an explicit completion signal)
 ;;; children (:include / :frame, in the text's order): tools (each item one copy of opendev.tool-system.tool.lisp), decisions (each item one copy of opendev.design-decision.lisp), changes (each item one copy of opendev.design-change.lisp)

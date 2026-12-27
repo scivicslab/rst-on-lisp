@@ -1,8 +1,8 @@
 ;;; subject: a transformation of packets that the subsystem must do in one direction and undo in the other (fragmentation,
 ;;;          defragmentation): why it is needed, which method does it and from where, its arguments, the data structure it is
 ;;;          built on, its variant paths, its outline, its time limit, and its code
-;;; made-from: doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p061-065 doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p066-070 doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p071-075 / s-frag s-fast slow (4/Sec11 Fragmentation, 4/Sec12 Fast Path, 4/Sec13 Slow Path)
-;;; made-from: doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p071-075 doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p076-080 doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p081-085 / defrag (4/Sec14 Defragmentation)
+;;; made-from: BooksInfra_px_275932_oo01 BooksInfra_px_f1f8cb_oo01 BooksInfra_px_6e1576_oo01 / s-frag s-fast slow (4/Sec11 Fragmentation, 4/Sec12 Fast Path, 4/Sec13 Slow Path)
+;;; made-from: BooksInfra_px_6e1576_oo01 BooksInfra_px_62c6f4_oo01 BooksInfra_px_0b6196_oo01 / defrag (4/Sec14 Defragmentation)
 ;;; members: p-frag-why p-frag-proto p-frag-output p-frag-df p-frag-end, s-fast, slow; the paragraphs of defrag
 ;;; children: each variant path is one copy of ipv4.transform-variant.lisp; each method walked through a copy of ipv4.path-method.lisp
 ;;; left-out: none

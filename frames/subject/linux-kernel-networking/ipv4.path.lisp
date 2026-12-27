@@ -1,10 +1,10 @@
 ;;; subject: one path a packet takes through the protocol subsystem (receive, multicast receive, send, forward): its entry
 ;;;          method, what decides where the packet goes, the figure of the path, the methods walked through with their checks,
 ;;;          and what the reader learned
-;;; made-from: doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p006-010 doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p011-015 / s-rx (4/Sec3 Receiving IPv4 Packets)
-;;; made-from: doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p011-015 doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p016-020 / s-mc (4/Sec4 Receiving IPv4 Multicast Packets)
-;;; made-from: doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p051-055 doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p056-060 doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p061-065 / s-tx (4/Sec10 Sending IPv4 Packets)
-;;; made-from: doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p081-085 doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p086-090 / fwd (4/Sec15 Forwarding)
+;;; made-from: BooksInfra_px_708338_oo01 BooksInfra_px_30da32_oo01 / s-rx (4/Sec3 Receiving IPv4 Packets)
+;;; made-from: BooksInfra_px_30da32_oo01 BooksInfra_px_4770bc_oo01 / s-mc (4/Sec4 Receiving IPv4 Multicast Packets)
+;;; made-from: BooksInfra_px_301e13_oo01 BooksInfra_px_be2df4_oo01 BooksInfra_px_275932_oo01 / s-tx (4/Sec10 Sending IPv4 Packets)
+;;; made-from: BooksInfra_px_0b6196_oo01 BooksInfra_px_8a7c3f_oo01 / fwd (4/Sec15 Forwarding)
 ;;; members: p-rx-main p-rx-hooks p-rx-cond p-rx-figure p-rx-paths p-rx-points p-rx-checks p-rx-verdicts p-rx-dst p-rx-dst-more p-rx-lookup p-rx-exdev p-rx-options p-rx-end;
 ;;;          p-mc-entry p-mc-callback p-mc-procfs p-mc-mfc p-mc-finish p-mc-end; p-tx-what p-tx-two p-tx-push p-tx-direct p-tx-figure p-tx-paths p-qx* p-strict p-push
 ;;;          p-opts p-getfrag p-cork p-append p-probe p-setup p-real p-tx-end; the paragraphs of fwd

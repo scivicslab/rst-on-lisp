@@ -1,5 +1,5 @@
 ;;; subject: opendev-terminal-agent-2603 2.5 Persistence Layer: what the agent keeps on disk across runs and where: sessions, an operation log for undo, configuration, and a cache of model facts, all as ordinary files
-;;; made-from: doc_Base012/docs/Papers-AgentHarness/opendev-terminal-agent/05_persistence/05_persistence.lisp / p-plain-files p-two-roots
+;;; made-from: PapersAgentHarness_px_cc8b47_oo01 / p-plain-files p-two-roots
 ;;; members: files roots
 ;;; children (:include / :frame, in the text's order): sessions opendev.persistence.sessions.lisp, operation-log opendev.persistence.operation-log.lisp, configuration opendev.persistence.configuration.lisp, model-cache opendev.persistence.model-cache.lisp
 ;;; elsewhere: none

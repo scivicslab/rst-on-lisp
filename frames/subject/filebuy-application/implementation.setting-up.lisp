@@ -1,5 +1,5 @@
 ;;; subject: globus-toolkit-4 24.1 Setting Up
-;;; made-from: doc_Base050/docs/Books-Programming/GlobusToolkit/Chap24/globus_toolkit_p411-420 / s241
+;;; made-from: BooksProgramming_px_c7cb11_oo01 / s241
 ;;; members: p-setup-what p-setup-machines p-setup-install p-setup-register p-setup-interval
 ;;; children: 24.1.1 implementation.single-machine.lisp (:include); each configuration change is one copy of implementation.config-change.lisp
 ;;; left-out: none

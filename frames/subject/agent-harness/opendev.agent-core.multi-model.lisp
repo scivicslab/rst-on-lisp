@@ -1,5 +1,5 @@
 ;;; subject: opendev-terminal-agent-2603 2.2.5 Workload-Optimized Multi-Model Architecture: why different kinds of work use different models, which model roles exist and what each falls back to, and how the clients and capability data are loaded
-;;; made-from: doc_Base012/docs/Papers-AgentHarness/opendev-terminal-agent/02_agent-core/02_agent-core.lisp / p-why-multi-model p-model-role-intro p-client-init-and-cache
+;;; made-from: PapersAgentHarness_px_73773d_oo01 / p-why-multi-model p-model-role-intro p-client-init-and-cache
 ;;; members: roles
 ;;; moved into design-decision items: p-why-multi-model (task-specific routing of models); p-client-init-and-cache (lazy client start, capability cache)
 ;;; children (:include / :frame, in the text's order): decisions (each item one copy of opendev.design-decision.lisp), role-list (each item one copy of opendev.agent-core.model-role.lisp)

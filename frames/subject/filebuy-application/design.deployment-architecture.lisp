@@ -1,5 +1,5 @@
 ;;; subject: globus-toolkit-4 23.4 Deployment Architecture
-;;; made-from: doc_Base050/docs/Books-Programming/GlobusToolkit/Chap23/globus_toolkit_p401-410 / s234
+;;; made-from: BooksProgramming_px_dcd87f_oo01 / s234
 ;;; members: p-deploy-hosts p-deploy-fig
 ;;; left-out: none (p-deploy-single -> 24.1.1 Running FileBuy on a Single Machine)
 ;;; included by: design.lisp (s-deploy); where the parts run

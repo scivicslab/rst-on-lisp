@@ -1,8 +1,8 @@
 ;;; subject: globus-toolkit-4 24 Implementation (Part IV The FileBuy Application): the implementation of a designed
 ;;;          distributed system, told as a roadmap to its code, one usage scenario at a time
-;;; made-from: doc_Base050/docs/Books-Programming/GlobusToolkit/Chap24/globus_toolkit_p411-420 / ch24 s241 s242
-;;; made-from: doc_Base050/docs/Books-Programming/GlobusToolkit/Chap24/globus_toolkit_p421-430 / s2421 s2422 s2423 s243 s244
-;;; made-from: doc_Base050/docs/Books-Programming/GlobusToolkit/Chap24/globus_toolkit_p431-440 / s2443 s2444 s2445 s2446 s2447
+;;; made-from: BooksProgramming_px_c7cb11_oo01 / ch24 s241 s242
+;;; made-from: BooksProgramming_px_8c9de2_oo01 / s2421 s2422 s2423 s243 s244
+;;; made-from: BooksProgramming_px_3c241a_oo01 / s2443 s2444 s2445 s2446 s2447
 ;;; members: p-roadmap p-why-terse p-new-code p-code-dirs p-code-dirs-list p-wsdl-dir p-version-note p-gt-required
 ;;; children: 24.1 implementation.setting-up.lisp (:include); 24.2-24.4 implementation.scenario.lisp (:frame, one copy per scenario)
 ;;; left-out: conclusion (the end of the book), part5 / appendix-a (Appendix A Installing the Globus Toolkit 4, a node of its own)

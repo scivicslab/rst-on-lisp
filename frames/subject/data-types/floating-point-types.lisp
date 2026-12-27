@@ -1,5 +1,5 @@
 ;;; subject: core-java-14-vol1 3.3.2 Floating-Point Types (under 3.3 Data Types)
-;;; made-from: doc_Base050/docs/Books-Programming/CoreJava14th_Vol1/Chap03/3. Fundamental Programming Structures in Java _ Core Java, Vol. I_ Fundamentals, 14th Edition_p011-015 / s332
+;;; made-from: BooksProgramming_p11_e44152_oo01 / s332
 ;;; members: p-fp-what p-fp-table p-fp-which p-fp-half p-fp-literals p-fp-exp p-fp-hex p-fp-ieee p-fp-specials p-fp-special-ex p-fp-nan p-fp-zero p-fp-money
 ;;; elsewhere: (p-fp-money names BigDecimal -> 3.9 Big Numbers, as where to go instead; the paragraph stays here)
 ;;; left-out: none

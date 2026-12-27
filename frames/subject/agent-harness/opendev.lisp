@@ -1,5 +1,5 @@
 ;;; subject: opendev-terminal-agent-2603 2.1 Overview (2 System Architecture): how one terminal coding agent is divided into layers, from the entry point to the files it keeps, with the safety measures that cut across them
-;;; made-from: doc_Base012/docs/Papers-AgentHarness/opendev-terminal-agent/02_agent-core/02_agent-core.lisp / p-architecture-layers p-entry-and-frontends p-agent-layer-parts p-tool-and-context-parts p-persistence-stores p-safety-need p-overview-roadmap
+;;; made-from: PapersAgentHarness_px_73773d_oo01 / p-architecture-layers p-entry-and-frontends p-agent-layer-parts p-tool-and-context-parts p-persistence-stores p-safety-need p-overview-roadmap
 ;;; members: architecture roadmap
 ;;; moved into design-decision items: p-safety-need (defense in depth instead of a single safety mechanism)
 ;;; children (:include / :frame, in the text's order): layers (each item one copy of opendev.layer.lisp), decisions (each item one copy of opendev.design-decision.lisp), agent-core opendev.agent-core.lisp, context-engineering opendev.context-engineering.lisp, tool-system opendev.tool-system.lisp, persistence-layer opendev.persistence.lisp

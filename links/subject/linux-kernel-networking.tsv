@@ -1,68 +1,68 @@
 # a_file	a_rule	b_file	b_rule	kind
 # concrete frames of subject/linux-kernel-networking and the book paragraphs they were made from.
 # Made by matching each :sample against the book by five-word runs, the shortest best-matching paragraph winning (FrameLinks_261022_oo01).
-subject/linux-kernel-networking/ipv4.code-step.lisp	step	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p031-035/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p031-035.lisp	p-fetch-opt	made-from
-subject/linux-kernel-networking/ipv4.code-step.lisp	step	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p061-065/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p061-065.lisp	p-frag-df	made-from
-subject/linux-kernel-networking/ipv4.code-step.lisp	step	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p066-070/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p066-070.lisp	fast-10	made-from
-subject/linux-kernel-networking/ipv4.header.lisp	p-end	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p001-005/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p001-005.lisp	p-header-end	made-from
-subject/linux-kernel-networking/ipv4.header.lisp	p-figure	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p001-005/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p001-005.lisp	p-figure	made-from
-subject/linux-kernel-networking/ipv4.header.lisp	p-holds	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p001-005/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p001-005.lisp	p-holds	made-from
-subject/linux-kernel-networking/ipv4.header.lisp	p-layout	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p001-005/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p001-005.lisp	p-layout	made-from
-subject/linux-kernel-networking/ipv4.header.lisp	p-struct	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p001-005/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p001-005.lisp	p-struct	made-from
-subject/linux-kernel-networking/ipv4.initialization.lisp	p-does	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p006-010/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p006-010.lisp	p-init-does	made-from
-subject/linux-kernel-networking/ipv4.initialization.lisp	p-next	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p006-010/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p006-010.lisp	p-init-paths	made-from
-subject/linux-kernel-networking/ipv4.initialization.lisp	p-which	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p006-010/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p006-010.lisp	p-init-which	made-from
-subject/linux-kernel-networking/ipv4.ip-options.lisp	o/end	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p046-050/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p046-050.lisp	p-frag-end	made-from
-subject/linux-kernel-networking/ipv4.ip-options.lisp	o/end	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p046-050/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p046-050.lisp	p-rx-done	made-from
-subject/linux-kernel-networking/ipv4.ip-options.lisp	o/forms	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p016-020/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p016-020.lisp	s-opt	made-from
-subject/linux-kernel-networking/ipv4.ip-options.lisp	o/kinds-intro	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p021-025/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p021-025.lisp	p-five-intro	made-from
-subject/linux-kernel-networking/ipv4.ip-options.lisp	o/rare	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p016-020/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p016-020.lisp	p-opt-why	made-from
-subject/linux-kernel-networking/ipv4.ip-options.lisp	o/size	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p016-020/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p016-020.lisp	p-opt-size	made-from
-subject/linux-kernel-networking/ipv4.ip-options.lisp	o/struct	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p026-030/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p026-030.lisp	p-struct	made-from
-subject/linux-kernel-networking/ipv4.ip-options.lisp	o/table-intro	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p021-025/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p021-025.lisp	p-names	made-from
-subject/linux-kernel-networking/ipv4.ip-options.lisp	o/table-intro	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p021-025/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p021-025.lisp	p-table-intro	made-from
-subject/linux-kernel-networking/ipv4.ip-options.lisp	o/type	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p021-025/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p021-025.lisp	p-type-fig	made-from
-subject/linux-kernel-networking/ipv4.lisp	p-covers	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p001-005/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p001-005.lisp	p-covers	made-from
-subject/linux-kernel-networking/ipv4.lisp	p-functions	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p001-005/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p001-005.lisp	p-functions	made-from
-subject/linux-kernel-networking/ipv4.lisp	p-prev	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p001-005/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p001-005.lisp	p-prev	made-from
-subject/linux-kernel-networking/ipv4.lisp	p-spec	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p001-005/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p001-005.lisp	p-rfc	made-from
-subject/linux-kernel-networking/ipv4.lisp	p-tasks	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p001-005/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p001-005.lisp	p-frag	made-from
-subject/linux-kernel-networking/ipv4.lisp	p-what	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p001-005/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p001-005.lisp	p-what	made-from
-subject/linux-kernel-networking/ipv4.option-kind.lisp	kind	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p021-025/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p021-025.lisp	p-ts-flags	made-from
-subject/linux-kernel-networking/ipv4.option-kind.lisp	kind	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p021-025/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p021-025.lisp	p-ts-what	made-from
-subject/linux-kernel-networking/ipv4.option-kind.lisp	kind	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p026-030/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p026-030.lisp	p-rest	made-from
-subject/linux-kernel-networking/ipv4.option-kind.lisp	kind	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p026-030/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p026-030.lisp	p-rr-what	made-from
-subject/linux-kernel-networking/ipv4.option-kind.lisp	kind	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p026-030/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p026-030.lisp	p-ts-fig6	made-from
-subject/linux-kernel-networking/ipv4.packet-transform.lisp	t/args	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p071-075/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p071-075.lisp	defrag-2	made-from
-subject/linux-kernel-networking/ipv4.packet-transform.lisp	t/args	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p071-075/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p071-075.lisp	defrag-3	made-from
-subject/linux-kernel-networking/ipv4.packet-transform.lisp	t/end	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p071-075/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p071-075.lisp	slow-13	made-from
-subject/linux-kernel-networking/ipv4.packet-transform.lisp	t/limit	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p076-080/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p076-080.lisp	defrag-7	made-from
-subject/linux-kernel-networking/ipv4.packet-transform.lisp	t/need	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p061-065/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p061-065.lisp	p-frag-why	made-from
-subject/linux-kernel-networking/ipv4.packet-transform.lisp	t/need	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p071-075/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p071-075.lisp	defrag-1	made-from
-subject/linux-kernel-networking/ipv4.packet-transform.lisp	t/outline	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p076-080/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p076-080.lisp	defrag-6	made-from
-subject/linux-kernel-networking/ipv4.packet-transform.lisp	t/structure	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p076-080/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p076-080.lisp	defrag-3	made-from
-subject/linux-kernel-networking/ipv4.packet-transform.lisp	t/structure	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p076-080/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p076-080.lisp	defrag-5	made-from
-subject/linux-kernel-networking/ipv4.path-method.lisp	method	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p016-020/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p016-020.lisp	p-mc-finish	made-from
-subject/linux-kernel-networking/ipv4.path-method.lisp	method	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p086-090/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p086-090.lisp	fwd-9	made-from
-subject/linux-kernel-networking/ipv4.path.lisp	path	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p006-010/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p006-010.lisp	p-rx-figure	made-from
-subject/linux-kernel-networking/ipv4.path.lisp	path	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p006-010/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p006-010.lisp	p-rx-hooks	made-from
-subject/linux-kernel-networking/ipv4.path.lisp	path	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p006-010/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p006-010.lisp	p-rx-main	made-from
-subject/linux-kernel-networking/ipv4.path.lisp	path	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p006-010/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p006-010.lisp	p-rx-paths	made-from
-subject/linux-kernel-networking/ipv4.path.lisp	path	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p011-015/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p011-015.lisp	p-rx-dst	made-from
-subject/linux-kernel-networking/ipv4.path.lisp	path	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p011-015/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p011-015.lisp	p-rx-end	made-from
-subject/linux-kernel-networking/ipv4.path.lisp	path	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p011-015/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p011-015.lisp	p-rx-verdicts	made-from
-subject/linux-kernel-networking/ipv4.path.lisp	path	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p051-055/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p051-055.lisp	p-tx-direct	made-from
-subject/linux-kernel-networking/ipv4.path.lisp	path	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p051-055/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p051-055.lisp	p-tx-two	made-from
-subject/linux-kernel-networking/ipv4.path.lisp	path	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p051-055/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p051-055.lisp	p-tx-what	made-from
-subject/linux-kernel-networking/ipv4.path.lisp	path	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p061-065/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p061-065.lisp	s-tx	made-from
-subject/linux-kernel-networking/ipv4.quick-reference.lisp	macros-intro	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p091-095/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p091-095.lisp	macros-1	made-from
-subject/linux-kernel-networking/ipv4.quick-reference.lisp	methods-intro	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p086-090/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p086-090.lisp	methods-1	made-from
-subject/linux-kernel-networking/ipv4.quick-reference.lisp	qr/intro	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p086-090/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p086-090.lisp	quickref	made-from
-subject/linux-kernel-networking/ipv4.reference-entry.lisp	entry	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p091-095/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p091-095.lisp	methods-10	made-from
-subject/linux-kernel-networking/ipv4.reference-entry.lisp	entry	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p091-095/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p091-095.lisp	methods-11	made-from
-subject/linux-kernel-networking/ipv4.struct-member.lisp	member	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p001-005/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p001-005.lisp	p-ihl	made-from
-subject/linux-kernel-networking/ipv4.struct-member.lisp	member	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p001-005/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p001-005.lisp	p-members	made-from
-subject/linux-kernel-networking/ipv4.summary.lisp	summary	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p086-090/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p086-090.lisp	summary	made-from
-subject/linux-kernel-networking/ipv4.transform-variant.lisp	variant	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p061-065/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p061-065.lisp	p-fast-check	made-from
-subject/linux-kernel-networking/ipv4.transform-variant.lisp	variant	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p061-065/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p061-065.lisp	p-fast-offsets	made-from
-subject/linux-kernel-networking/ipv4.transform-variant.lisp	variant	doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p066-070/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p066-070.lisp	fast-26	made-from
+subject/linux-kernel-networking/ipv4.code-step.lisp	step	BooksInfra_px_b1bb69_oo01	p-fetch-opt	made-from
+subject/linux-kernel-networking/ipv4.code-step.lisp	step	BooksInfra_px_275932_oo01	p-frag-df	made-from
+subject/linux-kernel-networking/ipv4.code-step.lisp	step	BooksInfra_px_f1f8cb_oo01	fast-10	made-from
+subject/linux-kernel-networking/ipv4.header.lisp	p-end	BooksInfra_px_8efdef_oo01	p-header-end	made-from
+subject/linux-kernel-networking/ipv4.header.lisp	p-figure	BooksInfra_px_8efdef_oo01	p-figure	made-from
+subject/linux-kernel-networking/ipv4.header.lisp	p-holds	BooksInfra_px_8efdef_oo01	p-holds	made-from
+subject/linux-kernel-networking/ipv4.header.lisp	p-layout	BooksInfra_px_8efdef_oo01	p-layout	made-from
+subject/linux-kernel-networking/ipv4.header.lisp	p-struct	BooksInfra_px_8efdef_oo01	p-struct	made-from
+subject/linux-kernel-networking/ipv4.initialization.lisp	p-does	BooksInfra_px_708338_oo01	p-init-does	made-from
+subject/linux-kernel-networking/ipv4.initialization.lisp	p-next	BooksInfra_px_708338_oo01	p-init-paths	made-from
+subject/linux-kernel-networking/ipv4.initialization.lisp	p-which	BooksInfra_px_708338_oo01	p-init-which	made-from
+subject/linux-kernel-networking/ipv4.ip-options.lisp	o/end	BooksInfra_px_79228c_oo01	p-frag-end	made-from
+subject/linux-kernel-networking/ipv4.ip-options.lisp	o/end	BooksInfra_px_79228c_oo01	p-rx-done	made-from
+subject/linux-kernel-networking/ipv4.ip-options.lisp	o/forms	BooksInfra_px_4770bc_oo01	s-opt	made-from
+subject/linux-kernel-networking/ipv4.ip-options.lisp	o/kinds-intro	BooksInfra_px_b66cf5_oo01	p-five-intro	made-from
+subject/linux-kernel-networking/ipv4.ip-options.lisp	o/rare	BooksInfra_px_4770bc_oo01	p-opt-why	made-from
+subject/linux-kernel-networking/ipv4.ip-options.lisp	o/size	BooksInfra_px_4770bc_oo01	p-opt-size	made-from
+subject/linux-kernel-networking/ipv4.ip-options.lisp	o/struct	BooksInfra_px_ae75d5_oo01	p-struct	made-from
+subject/linux-kernel-networking/ipv4.ip-options.lisp	o/table-intro	BooksInfra_px_b66cf5_oo01	p-names	made-from
+subject/linux-kernel-networking/ipv4.ip-options.lisp	o/table-intro	BooksInfra_px_b66cf5_oo01	p-table-intro	made-from
+subject/linux-kernel-networking/ipv4.ip-options.lisp	o/type	BooksInfra_px_b66cf5_oo01	p-type-fig	made-from
+subject/linux-kernel-networking/ipv4.lisp	p-covers	BooksInfra_px_8efdef_oo01	p-covers	made-from
+subject/linux-kernel-networking/ipv4.lisp	p-functions	BooksInfra_px_8efdef_oo01	p-functions	made-from
+subject/linux-kernel-networking/ipv4.lisp	p-prev	BooksInfra_px_8efdef_oo01	p-prev	made-from
+subject/linux-kernel-networking/ipv4.lisp	p-spec	BooksInfra_px_8efdef_oo01	p-rfc	made-from
+subject/linux-kernel-networking/ipv4.lisp	p-tasks	BooksInfra_px_8efdef_oo01	p-frag	made-from
+subject/linux-kernel-networking/ipv4.lisp	p-what	BooksInfra_px_8efdef_oo01	p-what	made-from
+subject/linux-kernel-networking/ipv4.option-kind.lisp	kind	BooksInfra_px_b66cf5_oo01	p-ts-flags	made-from
+subject/linux-kernel-networking/ipv4.option-kind.lisp	kind	BooksInfra_px_b66cf5_oo01	p-ts-what	made-from
+subject/linux-kernel-networking/ipv4.option-kind.lisp	kind	BooksInfra_px_ae75d5_oo01	p-rest	made-from
+subject/linux-kernel-networking/ipv4.option-kind.lisp	kind	BooksInfra_px_ae75d5_oo01	p-rr-what	made-from
+subject/linux-kernel-networking/ipv4.option-kind.lisp	kind	BooksInfra_px_ae75d5_oo01	p-ts-fig6	made-from
+subject/linux-kernel-networking/ipv4.packet-transform.lisp	t/args	BooksInfra_px_6e1576_oo01	defrag-2	made-from
+subject/linux-kernel-networking/ipv4.packet-transform.lisp	t/args	BooksInfra_px_6e1576_oo01	defrag-3	made-from
+subject/linux-kernel-networking/ipv4.packet-transform.lisp	t/end	BooksInfra_px_6e1576_oo01	slow-13	made-from
+subject/linux-kernel-networking/ipv4.packet-transform.lisp	t/limit	BooksInfra_px_62c6f4_oo01	defrag-7	made-from
+subject/linux-kernel-networking/ipv4.packet-transform.lisp	t/need	BooksInfra_px_275932_oo01	p-frag-why	made-from
+subject/linux-kernel-networking/ipv4.packet-transform.lisp	t/need	BooksInfra_px_6e1576_oo01	defrag-1	made-from
+subject/linux-kernel-networking/ipv4.packet-transform.lisp	t/outline	BooksInfra_px_62c6f4_oo01	defrag-6	made-from
+subject/linux-kernel-networking/ipv4.packet-transform.lisp	t/structure	BooksInfra_px_62c6f4_oo01	defrag-3	made-from
+subject/linux-kernel-networking/ipv4.packet-transform.lisp	t/structure	BooksInfra_px_62c6f4_oo01	defrag-5	made-from
+subject/linux-kernel-networking/ipv4.path-method.lisp	method	BooksInfra_px_4770bc_oo01	p-mc-finish	made-from
+subject/linux-kernel-networking/ipv4.path-method.lisp	method	BooksInfra_px_8a7c3f_oo01	fwd-9	made-from
+subject/linux-kernel-networking/ipv4.path.lisp	path	BooksInfra_px_708338_oo01	p-rx-figure	made-from
+subject/linux-kernel-networking/ipv4.path.lisp	path	BooksInfra_px_708338_oo01	p-rx-hooks	made-from
+subject/linux-kernel-networking/ipv4.path.lisp	path	BooksInfra_px_708338_oo01	p-rx-main	made-from
+subject/linux-kernel-networking/ipv4.path.lisp	path	BooksInfra_px_708338_oo01	p-rx-paths	made-from
+subject/linux-kernel-networking/ipv4.path.lisp	path	BooksInfra_px_30da32_oo01	p-rx-dst	made-from
+subject/linux-kernel-networking/ipv4.path.lisp	path	BooksInfra_px_30da32_oo01	p-rx-end	made-from
+subject/linux-kernel-networking/ipv4.path.lisp	path	BooksInfra_px_30da32_oo01	p-rx-verdicts	made-from
+subject/linux-kernel-networking/ipv4.path.lisp	path	BooksInfra_px_301e13_oo01	p-tx-direct	made-from
+subject/linux-kernel-networking/ipv4.path.lisp	path	BooksInfra_px_301e13_oo01	p-tx-two	made-from
+subject/linux-kernel-networking/ipv4.path.lisp	path	BooksInfra_px_301e13_oo01	p-tx-what	made-from
+subject/linux-kernel-networking/ipv4.path.lisp	path	BooksInfra_px_275932_oo01	s-tx	made-from
+subject/linux-kernel-networking/ipv4.quick-reference.lisp	macros-intro	BooksInfra_px_d72bf3_oo01	macros-1	made-from
+subject/linux-kernel-networking/ipv4.quick-reference.lisp	methods-intro	BooksInfra_px_8a7c3f_oo01	methods-1	made-from
+subject/linux-kernel-networking/ipv4.quick-reference.lisp	qr/intro	BooksInfra_px_8a7c3f_oo01	quickref	made-from
+subject/linux-kernel-networking/ipv4.reference-entry.lisp	entry	BooksInfra_px_d72bf3_oo01	methods-10	made-from
+subject/linux-kernel-networking/ipv4.reference-entry.lisp	entry	BooksInfra_px_d72bf3_oo01	methods-11	made-from
+subject/linux-kernel-networking/ipv4.struct-member.lisp	member	BooksInfra_px_8efdef_oo01	p-ihl	made-from
+subject/linux-kernel-networking/ipv4.struct-member.lisp	member	BooksInfra_px_8efdef_oo01	p-members	made-from
+subject/linux-kernel-networking/ipv4.summary.lisp	summary	BooksInfra_px_8a7c3f_oo01	summary	made-from
+subject/linux-kernel-networking/ipv4.transform-variant.lisp	variant	BooksInfra_px_275932_oo01	p-fast-check	made-from
+subject/linux-kernel-networking/ipv4.transform-variant.lisp	variant	BooksInfra_px_275932_oo01	p-fast-offsets	made-from
+subject/linux-kernel-networking/ipv4.transform-variant.lisp	variant	BooksInfra_px_f1f8cb_oo01	fast-26	made-from

@@ -1,6 +1,6 @@
 ;;; subject: linux-kernel-networking 4/Sec2 IPv4 Initialization: how a protocol subsystem registers its entry point with
 ;;;          the kernel, so that packets of that protocol reach its methods
-;;; made-from: doc_Base050/docs/Books-Infra/LinuxKernelNetworking/Chap04/CHAPTER 4_ IPv4 _ Linux Kernel Networking_ Implementation and Theory_p006-010 / s-init
+;;; made-from: BooksInfra_px_708338_oo01 / s-init
 ;;; members: p-init-which p-init-does p-init-paths
 ;;; left-out: none
 (defrule initialization -> p-which p-code/handler p-code/init p-does p-next)

@@ -1,5 +1,5 @@
 ;;; subject: opendev-terminal-agent-2603 2.4.1 Registry Architecture and Schema Construction: how tools are grouped behind one registry that builds their schemas and dispatches calls, and the design decisions about categories, hooks and approval
-;;; made-from: doc_Base012/docs/Papers-AgentHarness/opendev-terminal-agent/04_tool-system/04_tool-system.lisp / p-three-components p-schema-builder p-tool-registry
+;;; made-from: PapersAgentHarness_px_4b87f6_oo01 / p-three-components p-schema-builder p-tool-registry
 ;;; members: components schema dispatch
 ;;; moved into design-decision items: p-registry-need and p-registry-evolution (handler categories instead of a flat namespace), p-tool-lifecycle-hooks (lifecycle hooks), p-approval-gate (approval gate with autonomy levels and fixed danger rules), p-approval-persistence (persistence and precedence of approval rules)
 ;;; children (:include / :frame, in the text's order): decisions (each item one copy of opendev.design-decision.lisp)

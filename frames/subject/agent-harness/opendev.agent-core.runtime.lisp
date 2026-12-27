@@ -1,5 +1,5 @@
 ;;; subject: opendev-terminal-agent-2603 2.2.2 Agent Runtime Architecture: how the assembled agent turns a stateless model into a tool-using agent: the central loop, the subsystems around it, the steps of planning by a subagent, and the design decisions about modes and planning
-;;; made-from: doc_Base012/docs/Papers-AgentHarness/opendev-terminal-agent/02_agent-core/02_agent-core.lisp / p-harness-runtime p-six-phase-cycle p-input-and-output-boundary p-seven-subsystems p-planner-stages p-plan-review p-normal-mode p-replanning
+;;; made-from: PapersAgentHarness_px_73773d_oo01 / p-harness-runtime p-six-phase-cycle p-input-and-output-boundary p-seven-subsystems p-planner-stages p-plan-review p-normal-mode p-replanning
 ;;; members: harness cycle boundaries subsystems planner-stages plan-review normal-mode replanning
 ;;; moved into design-decision items: p-two-modes and p-mode-routing (two modes, chosen once per prompt), p-planning-by-subagent (planning delegated to a read-only subagent), p-old-plan-design and p-new-plan-design (the earlier state machine, and what the delegation brings)
 ;;; children (:include / :frame, in the text's order): subsystem-list (each item one copy of opendev.agent-core.subsystem.lisp), decisions (each item one copy of opendev.design-decision.lisp)

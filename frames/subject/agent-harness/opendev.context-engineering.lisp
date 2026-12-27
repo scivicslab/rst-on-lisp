@@ -1,5 +1,5 @@
 ;;; subject: opendev-terminal-agent-2603 2.3 Context Engineering Layer: the mechanisms that decide what the model sees at each step, from the system prompt to the compaction of a growing conversation
-;;; made-from: doc_Base012/docs/Papers-AgentHarness/opendev-terminal-agent/03_context-engineering/03_context-engineering.lisp / p-context-layer-defined p-context-layer-flow
+;;; made-from: PapersAgentHarness_px_ef6086_oo01 / p-context-layer-defined p-context-layer-flow
 ;;; members: quality flow
 ;;; children (:include / :frame, in the text's order): prompt-construction opendev.context-engineering.prompt-construction.lisp, tool-result opendev.context-engineering.tool-result.lisp, dual-memory opendev.context-engineering.dual-memory.lisp, reminders opendev.context-engineering.reminders.lisp, error-recovery opendev.context-engineering.error-recovery.lisp, compaction opendev.context-engineering.compaction.lisp, retrieval opendev.context-engineering.retrieval.lisp
 ;;; elsewhere: none

@@ -1,5 +1,5 @@
 ;;; subject: opendev-terminal-agent-2603 2.2.3 Conversation Lifecycle: the path of one user message from the entry points through the loop to persistence, with the hooks and the mechanisms that work across it
-;;; made-from: doc_Base012/docs/Papers-AgentHarness/opendev-terminal-agent/02_agent-core/02_agent-core.lisp / p-lifecycle-trace p-input-entry-paths p-iteration-sequence p-termination-and-save p-lifecycle-hooks p-cross-cutting-intro p-interrupt-tokens p-injection-queue p-cost-tracking
+;;; made-from: PapersAgentHarness_px_73773d_oo01 / p-lifecycle-trace p-input-entry-paths p-iteration-sequence p-termination-and-save p-lifecycle-hooks p-cross-cutting-intro p-interrupt-tokens p-injection-queue p-cost-tracking
 ;;; members: entry-paths iteration termination hooks cross-cutting
 ;;; children (:include / :frame, in the text's order): iteration-steps (each item one copy of opendev.agent-core.iteration-step.lisp), mechanisms (each item one copy of opendev.agent-core.mechanism.lisp)
 ;;; elsewhere: none

@@ -1,5 +1,5 @@
 ;;; subject: opendev-terminal-agent-2603 2.4.8 Subagent Delegation, Skills, and Batch Execution: the three tools that go beyond single calls: handing a subtask to a subagent, loading domain knowledge on demand, and running several calls in one turn
-;;; made-from: doc_Base012/docs/Papers-AgentHarness/opendev-terminal-agent/04_tool-system/04_tool-system.lisp / p-beyond-single-calls p-spawn-subagent p-subagent-auto-parallel p-spawn-parameters p-skills-defined p-skills-discovery-phase p-skills-loading-phase p-skill-tiers p-batch-tool p-delegation-evolution
+;;; made-from: PapersAgentHarness_px_4b87f6_oo01 / p-beyond-single-calls p-spawn-subagent p-subagent-auto-parallel p-spawn-parameters p-skills-defined p-skills-discovery-phase p-skills-loading-phase p-skill-tiers p-batch-tool p-delegation-evolution
 ;;; members: overview skills
 ;;; moved into design-decision items: p-skill-tiers (priority among skill locations); p-batch-tool (the caller states serial or parallel)
 ;;; children (:include / :frame, in the text's order): tools (each item one copy of opendev.tool-system.tool.lisp), skill-phases (each item one copy of opendev.tool-system.skill-phase.lisp), decisions (each item one copy of opendev.design-decision.lisp), changes (each item one copy of opendev.design-change.lisp)

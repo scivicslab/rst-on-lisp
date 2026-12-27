@@ -1,5 +1,5 @@
 ;;; subject: opendev-terminal-agent-2603 2.5.2 Operation Log and Undo: how every file operation by the tools is logged for a one-command undo, and how a shadow git repository covers side effects of shell commands
-;;; made-from: doc_Base012/docs/Papers-AgentHarness/opendev-terminal-agent/05_persistence/05_persistence.lisp / p-undo-need p-operation-record p-undo-procedure p-undo-and-vcs p-shadow-git
+;;; made-from: PapersAgentHarness_px_cc8b47_oo01 / p-undo-need p-operation-record p-undo-procedure p-undo-and-vcs p-shadow-git
 ;;; members: record undo
 ;;; moved into design-decision items: p-undo-need (log every file operation for a one-command undo); p-undo-and-vcs (undo alongside version control); p-shadow-git (a shadow git repository for side effects)
 ;;; children (:include / :frame, in the text's order): decisions (each item one copy of opendev.design-decision.lisp)

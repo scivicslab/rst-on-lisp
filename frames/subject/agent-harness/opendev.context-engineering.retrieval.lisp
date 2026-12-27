@@ -1,5 +1,5 @@
 ;;; subject: opendev-terminal-agent-2603 2.3.7 Context Retrieval and Assembly Pipeline: how the code the agent needs is found by tools of rising cost and put together with instructions and history within the token budget
-;;; made-from: doc_Base012/docs/Papers-AgentHarness/opendev-terminal-agent/03_context-engineering/03_context-engineering.lisp / p-retrieval-pipeline-need p-retrieval-tool-choice p-explorer-subagent-search p-context-assembly p-final-optimization p-escalation-flow p-bridge-to-tools
+;;; made-from: PapersAgentHarness_px_ef6086_oo01 / p-retrieval-pipeline-need p-retrieval-tool-choice p-explorer-subagent-search p-context-assembly p-final-optimization p-escalation-flow p-bridge-to-tools
 ;;; members: assembly optimization escalation
 ;;; moved into design-decision items: p-retrieval-pipeline-need (escalating layers instead of one-shot retrieval); p-retrieval-tool-choice (choose the tool by the strongest anchor); p-explorer-subagent-search (broad search delegated to an isolated subagent)
 ;;; children (:include / :frame, in the text's order): decisions (each item one copy of opendev.design-decision.lisp)

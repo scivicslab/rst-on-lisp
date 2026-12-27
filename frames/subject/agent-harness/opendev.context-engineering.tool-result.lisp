@@ -1,5 +1,5 @@
 ;;; subject: opendev-terminal-agent-2603 2.3.2 Tool Result Optimization: how tool outputs are shrunk before they enter the conversation: per-tool summaries, offloading of very large outputs, hints suited to the agent, and their link to compaction
-;;; made-from: doc_Base012/docs/Papers-AgentHarness/opendev-terminal-agent/03_context-engineering/03_context-engineering.lisp / p-verbose-tool-output p-per-tool-summarizer p-offload-large-output p-agent-aware-hints p-summary-and-compaction p-tool-output-evolution
+;;; made-from: PapersAgentHarness_px_ef6086_oo01 / p-verbose-tool-output p-per-tool-summarizer p-offload-large-output p-agent-aware-hints p-summary-and-compaction p-tool-output-evolution
 ;;; members: summarizer
 ;;; moved into design-decision items: p-verbose-tool-output (compact representations before entering the history); p-offload-large-output (very large outputs go to files); p-agent-aware-hints (recovery hints that fit the agent); p-summary-and-compaction (summaries reused in compaction)
 ;;; children (:include / :frame, in the text's order): decisions (each item one copy of opendev.design-decision.lisp), strategies (each item one copy of opendev.context-engineering.tool-type-strategy.lisp), changes (each item one copy of opendev.design-change.lisp)

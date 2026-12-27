@@ -1,5 +1,5 @@
 ;;; subject: opendev-terminal-agent-2603 2.4.2 File Operations: the five tools that read, create, edit, list and search files, with the checks that keep the agent from damaging files by stale or inexact edits
-;;; made-from: doc_Base012/docs/Papers-AgentHarness/opendev-terminal-agent/04_tool-system/04_tool-system.lisp / p-file-tools p-read-file p-write-file p-edit-content-drift p-edit-replacer-chain p-edit-safety-checks p-list-files p-search-tool p-edit-evolution
+;;; made-from: PapersAgentHarness_px_4b87f6_oo01 / p-file-tools p-read-file p-write-file p-edit-content-drift p-edit-replacer-chain p-edit-safety-checks p-list-files p-search-tool p-edit-evolution
 ;;; members: overview
 ;;; moved into design-decision items: p-edit-content-drift and p-edit-replacer-chain (a chain of replacers for inexact edits); p-edit-safety-checks (checks around an edit)
 ;;; children (:include / :frame, in the text's order): tools (each item one copy of opendev.tool-system.tool.lisp), decisions (each item one copy of opendev.design-decision.lisp), changes (each item one copy of opendev.design-change.lisp)

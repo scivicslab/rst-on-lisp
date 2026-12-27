@@ -1,5 +1,5 @@
 ;;; subject: opendev-terminal-agent-2603 2.5.3 Configuration: the four tiers of settings, each overriding the one below it, and how the context limit follows from the chosen model
-;;; made-from: doc_Base012/docs/Papers-AgentHarness/opendev-terminal-agent/05_persistence/05_persistence.lisp / p-config-tiers p-config-precedence p-context-limit-derived
+;;; made-from: PapersAgentHarness_px_cc8b47_oo01 / p-config-tiers p-config-precedence p-context-limit-derived
 ;;; members: none
 ;;; moved into design-decision items: p-config-tiers (a hierarchy of settings); p-config-precedence (which tier wins, loaded once); p-context-limit-derived (the context limit follows the model)
 ;;; children (:include / :frame, in the text's order): decisions (each item one copy of opendev.design-decision.lisp), tier-list (each item one copy of opendev.persistence.tier.lisp)

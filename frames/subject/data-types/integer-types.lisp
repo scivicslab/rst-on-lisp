@@ -1,6 +1,6 @@
 ;;; subject: core-java-14-vol1 3.3.1 Integer Types (under 3.3 Data Types)
-;;; made-from: doc_Base050/docs/Books-Programming/CoreJava14th_Vol1/Chap03/3. Fundamental Programming Structures in Java _ Core Java, Vol. I_ Fundamentals, 14th Edition_p006-010 / s331
-;;; made-from: doc_Base050/docs/Books-Programming/CoreJava14th_Vol1/Chap03/3. Fundamental Programming Structures in Java _ Core Java, Vol. I_ Fundamentals, 14th Edition_p011-015 / s331
+;;; made-from: BooksProgramming_p6_b5d810_oo01 / s331
+;;; made-from: BooksProgramming_p11_e44152_oo01 / s331
 ;;; members: p-int-what p-int-table p-int-which p-int-fixed p-int-literals p-int-binary p-int-unsigned p-int-as-unsigned
 ;;; elsewhere: p-int-c -> 3.3 Data Types (it is about all numeric types, and repeats p-int-fixed)
 ;;; left-out: none

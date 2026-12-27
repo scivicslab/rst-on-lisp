@@ -1,5 +1,5 @@
 ;;; subject: globus-toolkit-4 23.2 FileBuy System Overview
-;;; made-from: doc_Base050/docs/Books-Programming/GlobusToolkit/Chap23/globus_toolkit_p391-400 / s232
+;;; made-from: BooksProgramming_px_e26cf3_oo01 / s232
 ;;; members: p-filebuy-what p-filebuy-vo
 ;;; left-out: none
 ;;; included by: design.lisp (s-system); the designed system, mapped onto the kind

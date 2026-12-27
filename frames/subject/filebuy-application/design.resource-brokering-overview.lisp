@@ -1,5 +1,5 @@
 ;;; subject: globus-toolkit-4 23.1 Resource Brokering Overview
-;;; made-from: doc_Base050/docs/Books-Programming/GlobusToolkit/Chap23/globus_toolkit_p391-400 / s231
+;;; made-from: BooksProgramming_px_e26cf3_oo01 / s231
 ;;; members: p-broker-what p-broker-ex p-broker-term p-broker-vo p-broker-index p-broker-gateway p-broker-steps-intro p-broker-steps
 ;;; left-out: p-broker-complex (information systems out of scope), p-broker-index-own (a remark on one figure), p-broker-next (a transition)
 ;;; included by: design.lisp (s-concept); the kind of system the designed system belongs to: what it does, its components, how they interact

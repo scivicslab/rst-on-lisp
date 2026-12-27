@@ -1,5 +1,5 @@
 ;;; subject: opendev-terminal-agent-2603 2.2.6 Extended ReAct Execution Loop: the loop that carries out one user query: what runs it and why its reasoning is split from its acting, the phases of one cycle, how a stuck loop is caught and escalated, and how the loop ends
-;;; made-from: doc_Base012/docs/Papers-AgentHarness/opendev-terminal-agent/02_agent-core/02_agent-core.lisp / s37 (p-executor-start p-thinking-split-from-acting; s38 .. s44)
+;;; made-from: PapersAgentHarness_px_73773d_oo01 / s37 (p-executor-start p-thinking-split-from-acting; s38 .. s44)
 ;;; members (by role): loop-executor (p-executor-start), loop-purpose (p-thinking-split-from-acting), loop-query-setup (p-query-initialization), phases (p-phase-context-management p-phase-thinking p-phase-action p-phase-dispatch, one copy of the phase sub-frame each), loop-branch (p-phase-decision), loop-repeat-handling (p-stuck-loop-detection), loop-ending-paths and loop-premature-end-guard (p-loop-termination), loop-failures-added-mechanisms (p-failures-that-shaped-the-loop)
 ;;; children (:frame): phases (each item one copy of opendev.agent-core.react-loop.phase.lisp)
 ;;; elsewhere: none

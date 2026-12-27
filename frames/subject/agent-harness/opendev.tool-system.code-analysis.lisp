@@ -1,5 +1,5 @@
 ;;; subject: opendev-terminal-agent-2603 2.4.5 Multi-Language Semantic Code Analysis via LSP: how symbol-level navigation and editing tools are built on language servers behind four layers with a content-hash cache
-;;; made-from: doc_Base012/docs/Papers-AgentHarness/opendev-terminal-agent/04_tool-system/04_tool-system.lisp / p-lsp-tools p-lsp-layers p-lsp-cache p-find-symbol p-find-references p-rename-symbol p-replace-body p-insert-symbol p-lsp-evolution
+;;; made-from: PapersAgentHarness_px_4b87f6_oo01 / p-lsp-tools p-lsp-layers p-lsp-cache p-find-symbol p-find-references p-rename-symbol p-replace-body p-insert-symbol p-lsp-evolution
 ;;; members: layers
 ;;; moved into design-decision items: p-lsp-tools (language servers instead of custom parsers); p-lsp-cache (a two-level cache keyed by content hash)
 ;;; children (:include / :frame, in the text's order): decisions (each item one copy of opendev.design-decision.lisp), layer-list (each item one copy of opendev.tool-system.lsp-layer.lisp), tools (each item one copy of opendev.tool-system.tool.lisp), changes (each item one copy of opendev.design-change.lisp)

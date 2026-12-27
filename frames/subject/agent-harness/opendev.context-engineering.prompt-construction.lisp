@@ -1,5 +1,5 @@
 ;;; subject: opendev-terminal-agent-2603 2.3.1 Dynamic System Prompt Construction: how the system prompt is put together at start-up from sections by a composer, and the design decisions about loading, modes, placeholders, providers, caching and fallbacks
-;;; made-from: doc_Base012/docs/Papers-AgentHarness/opendev-terminal-agent/03_context-engineering/03_context-engineering.lisp / p-prompt-is-control p-prompt-pipeline
+;;; made-from: PapersAgentHarness_px_ef6086_oo01 / p-prompt-is-control p-prompt-pipeline
 ;;; members: control pipeline
 ;;; moved into design-decision items: p-monolithic-prompt-costs (context-sensitive loading of sections), p-prompt-tiers and p-mode-specific-prompts (separate prompts per reasoning mode), p-template-variables (placeholders resolved by a registry), p-provider-sections (provider-specific sections), p-prompt-caching (a stable part and a dynamic part), p-prompt-fallbacks (what happens when sections are missing)
 ;;; children (:include / :frame, in the text's order): composer-steps (each item one copy of opendev.context-engineering.composer-step.lisp), decisions (each item one copy of opendev.design-decision.lisp)

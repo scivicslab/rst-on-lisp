@@ -1,5 +1,5 @@
 ;;; subject: opendev-terminal-agent-2603 2.4 Tool System: the actions the agent can take on its environment, organised by a registry into handler categories, with approval and hooks in front of every call
-;;; made-from: doc_Base012/docs/Papers-AgentHarness/opendev-terminal-agent/04_tool-system/04_tool-system.lisp / p-tool-ecosystem
+;;; made-from: PapersAgentHarness_px_4b87f6_oo01 / p-tool-ecosystem
 ;;; members: ecosystem
 ;;; children (:include / :frame, in the text's order): registry opendev.tool-system.registry.lisp, file-operations opendev.tool-system.file-operations.lisp, shell-execution opendev.tool-system.shell-execution.lisp, web-interaction opendev.tool-system.web-interaction.lisp, code-analysis opendev.tool-system.code-analysis.lisp, user-interaction opendev.tool-system.user-interaction.lisp, external-tools opendev.tool-system.external-tools.lisp, delegation opendev.tool-system.delegation.lisp
 ;;; elsewhere: none

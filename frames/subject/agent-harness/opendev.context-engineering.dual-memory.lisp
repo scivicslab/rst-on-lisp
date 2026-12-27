@@ -1,5 +1,5 @@
 ;;; subject: opendev-terminal-agent-2603 2.3.3 Dual-Memory Architecture for Bounded Thinking: how the thinking step gets a bounded context from a periodically regenerated summary of the whole history plus the latest messages verbatim
-;;; made-from: doc_Base012/docs/Papers-AgentHarness/opendev-terminal-agent/03_context-engineering/03_context-engineering.lisp / p-dual-memory-tension p-episodic-memory p-working-memory p-combined-context p-dual-memory-evolution
+;;; made-from: PapersAgentHarness_px_ef6086_oo01 / p-dual-memory-tension p-episodic-memory p-working-memory p-combined-context p-dual-memory-evolution
 ;;; members: combined
 ;;; moved into design-decision items: p-dual-memory-tension (summary plus recent messages); p-episodic-memory (a summary regenerated from the full history); p-working-memory (recent messages kept verbatim)
 ;;; children (:include / :frame, in the text's order): decisions (each item one copy of opendev.design-decision.lisp), changes (each item one copy of opendev.design-change.lisp)

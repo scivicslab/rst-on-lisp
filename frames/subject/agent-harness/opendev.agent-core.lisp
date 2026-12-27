@@ -1,5 +1,5 @@
 ;;; subject: opendev-terminal-agent-2603 2.2 Agent Core Layer: the layer between the interface and the tools: how an agent is built before the first prompt and how it works after it
-;;; made-from: doc_Base012/docs/Papers-AgentHarness/opendev-terminal-agent/02_agent-core/02_agent-core.lisp / p-agent-core-place
+;;; made-from: PapersAgentHarness_px_73773d_oo01 / p-agent-core-place
 ;;; members: place perspectives
 ;;; children (:include / :frame, in the text's order): scaffolding opendev.agent-core.scaffolding.lisp, runtime opendev.agent-core.runtime.lisp, lifecycle opendev.agent-core.lifecycle.lisp, repl-dispatch opendev.agent-core.repl-dispatch.lisp, multi-model opendev.agent-core.multi-model.lisp, react-loop opendev.agent-core.react-loop.lisp, subagents opendev.agent-core.subagents.lisp
 ;;; elsewhere: none

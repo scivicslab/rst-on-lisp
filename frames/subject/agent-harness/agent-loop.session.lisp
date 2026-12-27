@@ -1,5 +1,5 @@
 ;;; subject: claude-agent-sdk-agent-loop 7 Sessions and continuity: how a run is identified, resumed and branched, and how its transcript outlives a host
-;;; made-from: doc_Base012/docs/Papers-AgentHarness/claude-agent-loop/claude-agent-loop.lisp / s-sessions
+;;; made-from: PapersAgentHarness_px_1dee65_oo01 / s-sessions
 ;;; members: p-session-id p-session-resume p-session-store
 ;;; children: none
 ;;; elsewhere: none

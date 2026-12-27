@@ -1,5 +1,5 @@
 ;;; subject: opendev-terminal-agent-2603 2.2.4 REPL Command Dispatch: how input that needs no model is handled directly by commands, and how commands differ from the tools the model calls
-;;; made-from: doc_Base012/docs/Papers-AgentHarness/opendev-terminal-agent/02_agent-core/02_agent-core.lisp / p-dual-path-dispatch p-command-handler p-handler-categories p-command-side-effects p-commands-versus-tools
+;;; made-from: PapersAgentHarness_px_73773d_oo01 / p-dual-path-dispatch p-command-handler p-handler-categories p-command-side-effects p-commands-versus-tools
 ;;; members: groups effects
 ;;; moved into design-decision items: p-dual-path-dispatch (input that needs no model is handled by commands); p-command-handler (a common base class with injected managers); p-commands-versus-tools (commands kept apart from agent tools)
 ;;; children (:include / :frame, in the text's order): decisions (each item one copy of opendev.design-decision.lisp), group-list (each item one copy of opendev.agent-core.command-group.lisp)

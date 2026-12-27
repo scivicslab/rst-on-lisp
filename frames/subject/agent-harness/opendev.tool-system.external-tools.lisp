@@ -1,5 +1,5 @@
 ;;; subject: opendev-terminal-agent-2603 2.4.7 Token-Efficient External Tool Discovery via MCP: how external tools are found by keyword search and only the found tools have their schemas put in the context
-;;; made-from: doc_Base012/docs/Papers-AgentHarness/opendev-terminal-agent/04_tool-system/04_tool-system.lisp / p-lazy-discovery-need p-discovery-flow p-search-tools-detail p-discovery-evolution
+;;; made-from: PapersAgentHarness_px_4b87f6_oo01 / p-lazy-discovery-need p-discovery-flow p-search-tools-detail p-discovery-evolution
 ;;; members: flow
 ;;; moved into design-decision items: p-lazy-discovery-need (external tools discovered on demand); p-search-tools-detail (detail levels and scoring of the search)
 ;;; children (:include / :frame, in the text's order): decisions (each item one copy of opendev.design-decision.lisp), tools (each item one copy of opendev.tool-system.tool.lisp), changes (each item one copy of opendev.design-change.lisp)

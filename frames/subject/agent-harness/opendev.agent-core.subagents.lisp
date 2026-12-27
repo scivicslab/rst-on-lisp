@@ -1,5 +1,5 @@
 ;;; subject: opendev-terminal-agent-2603 2.2.7 Subagent Orchestration: how the main agent hands subtasks to specialised subagents with limited tools, runs them side by side, and keeps them from running without end
-;;; made-from: doc_Base012/docs/Papers-AgentHarness/opendev-terminal-agent/02_agent-core/02_agent-core.lisp / p-why-subagents p-subagent-roles-intro p-subagent-restriction p-subagent-parallelism p-subagent-prompt-refinements p-subagent-evolution
+;;; made-from: PapersAgentHarness_px_73773d_oo01 / p-why-subagents p-subagent-roles-intro p-subagent-restriction p-subagent-parallelism p-subagent-prompt-refinements p-subagent-evolution
 ;;; members: why roles
 ;;; moved into design-decision items: p-subagent-restriction (limited tools per subagent); p-subagent-parallelism (running subagents side by side); p-subagent-prompt-refinements (stop conditions in subagent prompts)
 ;;; children (:include / :frame, in the text's order): role-list (each item one copy of opendev.agent-core.subagent-role.lisp), decisions (each item one copy of opendev.design-decision.lisp), changes (each item one copy of opendev.design-change.lisp)

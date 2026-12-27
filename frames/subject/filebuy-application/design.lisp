@@ -1,6 +1,6 @@
 ;;; subject: globus-toolkit-4 23 Design (Part IV The FileBuy Application): the design of one distributed system, told with a simplified UML before any code is written
-;;; made-from: doc_Base050/docs/Books-Programming/GlobusToolkit/Chap23/globus_toolkit_p391-400 / ch23
-;;; made-from: doc_Base050/docs/Books-Programming/GlobusToolkit/Chap23/globus_toolkit_p401-410 / s2331 s2332 s2333 s234 s235 s236
+;;; made-from: BooksProgramming_px_e26cf3_oo01 / ch23
+;;; made-from: BooksProgramming_px_dcd87f_oo01 / s2331 s2332 s2333 s234 s235 s236
 ;;; children: each section is one child frame, put in with :include; the children list their own members and left-out paragraphs
 ;;; elsewhere: s225 -> 22.5 The Delegation Service; part4 (p-part-before p-part-filebuy p-part-two) -> Part IV; p-deploy-single -> 24.1.1 Running FileBuy on a Single Machine
 (in-package :rst)
